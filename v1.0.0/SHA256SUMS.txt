@@ -1,2 +1,2 @@
-1c754bcb7cc22db2b0c90b0cf5eb7f46663fb6706375f757a0492aae20b7857f  FRIDAY-1.0.0-android.apk
-a685d4ac2b3841841493f48cfaba79b25dfeb88e9dfa8a5402e28638869870c1  FRIDAY-1.0.0-macos.dmg
+b55aadd94880c7acfe38d05ccac5d64c76a85da561be0bc2379eda25aad5421c  FRIDAY-1.0.0-android.apk
+974ffec4404fee35976ac0abb81c1c4c96fdb45ef510cdb88df63bf63d05ed7b  FRIDAY-1.0.0-macos.dmg
